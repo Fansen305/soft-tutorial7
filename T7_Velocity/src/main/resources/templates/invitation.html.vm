@@ -1,0 +1,36 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Party Invitation</title>
+    <style>
+        .container { width: 600px; margin: 0 auto; padding: 20px; font-family: Arial, sans-serif; font-weight: bold; }
+        .address { margin: 20px 0; line-height: 1.8; font-weight: bold; }
+        .greeting { margin: 30px 0; line-height: 1.6; font-weight: bold;  }
+        .signature { margin-top: 40px; font-weight: bold; }
+    </style>
+</head>
+<body>
+<i>
+    <div class="container">
+        <div class="address">
+            To:<br>
+            #if($person.gender == 'MALE')
+                Mr. ${person.firstName} ${person.name}<br>
+            #elseif($person.gender == 'FEMALE')
+                Ms. ${person.firstName} ${person.name}<br>
+            #end
+            ${person.address.number} ${person.address.street}<br>
+            ${person.address.town}
+        </div>
+        <div class="greeting">
+            Dear ${person.firstName},<br><br>
+            I would like to invite you to a party this Saturday, 8PM at my place.
+        </div>
+        <div class="signature">
+            Cheers,me
+        </div><br><br>
+        ------------------------------------------------------------------
+    </div>
+    <i>
+</body>
+</html>

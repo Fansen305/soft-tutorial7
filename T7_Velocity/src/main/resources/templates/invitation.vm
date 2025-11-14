@@ -1,0 +1,12 @@
+To
+#if($person.gender == 'MALE')Mr. #elseif($person.gender == 'FEMALE')Ms. #end${person.firstName} ${person.name}
+${person.address.number} ${person.address.street}
+${person.address.town}
+
+Dear ${person.firstName},
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,me
+
+---------------------------------------------------------------
